@@ -177,26 +177,26 @@ body.locked{overflow:hidden;height:100svh}
 .cover > *{position:absolute; margin:0; left:0; width:96.8%; text-align:center}
 .cover svg{display:block; width:100%; height:auto}
 .arc{left:39.6%; width:25.6%; top:5.5%; color:var(--ink)}
-.names{left:14.7%; width:67.5%; top:18%; color:var(--ink)}
-.date-mark{left:34.6%; width:27.7%; top:30.8%; color:var(--ink)}
+.names{left:14.7%; width:67.5%; top:18.2%; color:var(--ink)}
+.date-mark{left:34.6%; width:27.7%; top:30.5%; color:var(--ink)}
 .invited{
   top:37.8%; font-family:var(--serif); font-weight:500; line-height:1;
   font-size:23px; font-size:4.3cqw; letter-spacing:.2em; text-indent:.2em;
 }
 .families{
-  top:44.9%; display:flex; gap:3%;
-  font-family:var(--serif); font-weight:500; line-height:1.35;
+  left:4.05%; width:92.9%; top:45%; display:flex; gap:0;
+  font-family:var(--serif); font-weight:500; line-height:1.2;
   font-size:15px; font-size:2.85cqw; letter-spacing:.13em;
 }
 .families div{flex:1}
 .families span{display:block; letter-spacing:.19em}
-.cover-foot{bottom:.8%}
+.cover-foot{left:0; width:100%; bottom:.8%}
 .venue-name{font-family:var(--serif); font-weight:500; line-height:1.2;
   font-size:14px; font-size:2.6cqw; letter-spacing:.2em; text-indent:.2em}
 .venue-adr{font-family:var(--serif); line-height:1.25; color:var(--ink);
   font-size:13px; font-size:2.5cqw; letter-spacing:.07em; margin-top:.25em}
 .cover-note{font-family:var(--serif); color:var(--ink); line-height:1.5;
-  font-size:13px; font-size:2.45cqw; letter-spacing:.03em; margin-top:.9em}
+  font-size:13px; font-size:2.45cqw; letter-spacing:.03em; margin-top:.9em; text-wrap:balance; text-align:center}
 
 /* --- geri sayım --- */
 .countdown{
@@ -229,11 +229,11 @@ body.locked{overflow:hidden;height:100svh}
 }
 .rundown .ic{display:flex; align-items:center; justify-content:center}
 .rundown .ic img{height:5.6cqw; width:auto; max-width:100%; display:block}
-.r-time{font-family:var(--serif); font-weight:600; font-size:14px; font-size:3.5cqw; letter-spacing:.02em}
+.r-time{font-family:var(--serif); font-weight:500; font-size:14px; font-size:3.5cqw; letter-spacing:.02em}
 .r-name{font-family:var(--serif); font-weight:500; font-size:13px; font-size:3.35cqw;
   letter-spacing:.05em; text-transform:uppercase; line-height:1.15}
 .closing{
-  left:1.6%; width:96.8%; top:76.6%; text-align:center;
+  left:1.6%; width:96.8%; top:74%; text-align:center;
   font-family:var(--serif); color:var(--ink); line-height:1.42;
   font-size:15px; font-size:3.85cqw; letter-spacing:.01em;
 }
@@ -365,9 +365,10 @@ input::placeholder,textarea::placeholder{color:#b3a78f}
         <div>SÜHEYLA &amp; KADİR<span>TEMİZ</span></div>
       </div>
       <div class="cover-foot">
-        <p class="venue-name">HANGAR EVENT HALL</p>
-        <p class="venue-adr">YEŞİLKENT, 555. CAD NO:179/A, MERKEZ/ÇANKAYA/ANKARA</p>
-        <p class="cover-note">Bu mutlu günde aramızda olmanızı diler, kaç kişi katılacağınızı LCV'ye bildirmenizi rica ederiz.</p>
+        <p class="venue-name"><strong>HANGAR EVENT HALL</strong></p>
+        <p class="venue-adr">YEŞİLKENT, 555. CAD NO:179/A, ÇANKAYA/ANKARA</p>
+        <!-- <p class="venue-adr">(EYMİR GÖLÜ YAKINI)</p> -->
+        <p class="cover-note">Bu mutlu günümüzde aramızda olmanızı diler, katılım durumunuzu LCV formunda bildirmenizi rica ederiz.</p>
       </div>
     </section>
 
@@ -408,7 +409,7 @@ input::placeholder,textarea::placeholder{color:#b3a78f}
     <section class="rsvp" id="rsvp">
       <div id="formWrap">
         <h2>LCV</h2>
-        <p class="sub">Lütfen 1 Eylül 2026'ya kadar bize katılıp katılamayacağınızı bildiriniz.</p>
+        <p class="sub">Sizleri en iyi şekilde ağırlayabilmemiz için katılım durumunuzu en geç 1 Eylül tarihine kadar bildirmenizi rica ederiz.</p>
 
         <form id="rsvpForm" novalidate>
           <div class="field">
