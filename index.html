@@ -508,7 +508,7 @@ const params = new URLSearchParams(location.search);
 const invitee = (params.get("ad") || params.get("isim") || "").trim();
 if (invitee) {
   document.getElementById("guestName").textContent = "Sn. ".concat(invitee);
-  document.getElementById("name").value = "Sn. ".concat(invitee);
+  document.getElementById("name").value = invitee;
 }
 
 /* ---------- zarf ---------- */
